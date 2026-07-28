@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      main {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .container {
+        width: 400px;
+        border: 2px solid #ddd;
+        padding: 20px;
+      }
+      p {
+        margin: 10px;
+      }
+      button {
+        outline: 0;
+        border: 0;
+        padding: 10px;
+        border-radius: 5px;
+        text-transform: capitalize;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi
+          autem consectetur, laudantium, quo ea libero rem ex saepe, iste
+          reiciendis ratione laboriosam officiis impedit neque! Ullam dolore
+          amet natus doloremque.
+        </p>
+        <button style="background-color: blue">change color</button>
+        <br />
+        <span>change font size:</span>
+        <button style="background-color: brown">+</button>
+        <button style="background-color: mediumseagreen">-</button>
+
+        <script>
+          const changeColorBtn = document.querySelector("button");
+          const changeFontSizeBtns = document.querySelectorAll("button");
+          const p = document.querySelector("p");
+
+          const currentFontSize = 20;
+
+          changeColorBtn.addEventListener("click", () => {
+            p.style.color = [
+              "red",
+              "green",
+              "blue",
+              "orange",
+              "purple",
+              "brown",
+              "pink",
+            ][Math.floor(Math.random() * 7)];
+            
+            changeColorBtn.style.backgroundColor = [
+              "red",
+              "green",
+              "blue",
+              "orange",
+              "purple",
+              "brown",
+              "pink",
+            ][Math.floor(Math.random() * 7)];
+          });
+
+          changeFontSizeBtns[1].addEventListener("click", () => {
+            p.style.fontSize = `${currentFontSize + 5}px`;
+          });
+
+          changeFontSizeBtns[2].addEventListener("click", () => {
+            p.style.fontSize = `${currentFontSize - 5}px`;
+          });
+        </script>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+      integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style1.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">
+        <i class="fa-solid fa-leaf"></i>
+        <h1>logo</h1>
+      </div>
+      <ul>
+        <li class="close"><i class="fa-solid fa-x"></i></li>
+        <li><a href="">home</a></li>
+        <li><a href="">about</a></li>
+        <li><a href="">services</a></li>
+        <li><a href="">members</a></li>
+        <li><a href="">contact us</a></li>
+      </ul>
+      <div class="bar">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </nav>
+    <main>
+      <div class="card-container"></div>
+    </main>
+    <script>
+      const bar = document.querySelector(".bar");
+      const close = document.querySelector(".close");
+      const ul = document.querySelector("ul");
+      bar.addEventListener("click", () => {
+        ul.classList.add("show");
+      });
+      close.addEventListener("click", () => {
+        ul.classList.remove("show");
+      });
+
+      const cardContainer = document.querySelector(".card-container");
+      const data = [
+        {
+          id: 1,
+          name: "john doe",
+          src: "images/product1.jpg",
+        },
+        {
+          id: 2,
+          name: "jane doe",
+          src: "images/product2.jpg",
+        },
+        {
+          id: 3,
+          name: "mike smith",
+          src: "images/product3.jpg",
+        },
+        {
+          id: 4,
+          name: "sarah johnson",
+          src: "images/product4.jpg",
+        },
+        {
+          id: 5,
+          name: "david lee",
+          src: "images/product5.jpg",
+        },
+        {
+          id: 6,
+          name: "emily chen",
+          src: "images/product6.jpg",
+        },
+        {
+          id: 7,
+          name: "michael brown",
+          src: "images/product7.jpg",
+        },
+        {
+          id: 8,
+          name: "olivia davis",
+          src: "images/product8.jpg",
+        },
+      ];
+
+      data.map((e) => {
+        cardContainer.innerHTML += `
+        <div class="card">
+           <div class="img-container">
+        <img src="${e.src}" alt="">
+           </div>
+           <div class="text">
+        <h2>${e.name}</h2>
+        <button>view profile</button>
+      </div>
+            </div>`;
+      });
+    </script>
+  </body>
+</html>

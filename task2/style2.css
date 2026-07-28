@@ -1,0 +1,224 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #252b42;
+}
+
+header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 25px 80px;
+}
+
+.logo {
+  color: white;
+}
+
+nav ul {
+  display: flex;
+
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 18px;
+}
+
+nav ul li a {
+  text-decoration: none;
+
+  color: white;
+
+  font-size: 15px;
+}
+
+.buttons {
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+}
+
+.login {
+  color: white;
+
+  text-decoration: none;
+}
+
+.join {
+  background: #23a6f0;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding: 12px 20px;
+
+  border-radius: 5px;
+}
+
+.hero {
+  text-align: center;
+
+  margin-top: 90px;
+
+  color: white;
+}
+
+.hero h4 {
+  color: #23a6f0;
+
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 60px;
+
+  margin-bottom: 25px;
+}
+
+.hero p {
+  width: 500px;
+
+  margin: auto;
+
+  color: #ddd;
+
+  line-height: 28px;
+}
+
+.hero-btn {
+  margin-top: 35px;
+}
+
+.btn1 {
+  background: #23a6f0;
+
+  color: white;
+
+  border: none;
+
+  padding: 15px 30px;
+
+  margin-right: 10px;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+}
+
+.btn2 {
+  background: transparent;
+
+  color: #23a6f0;
+
+  border: 2px solid #23a6f0;
+
+  padding: 15px 30px;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+}
+
+.btn1:hover {
+  background: #1586c9;
+}
+
+.btn2:hover {
+  background: #23a6f0;
+
+  color: white;
+}
+
+.cards {
+  width: 90%;
+
+  margin: 80px auto;
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 25px;
+}
+
+.card {
+  width: 340px;
+
+  background: white;
+
+  padding: 35px;
+
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card i {
+  width: 60px;
+
+  height: 60px;
+
+  background: #ffe9e9;
+
+  color: #e74040;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  border-radius: 10px;
+
+  font-size: 24px;
+
+  margin-bottom: 25px;
+}
+
+.card hr {
+  width: 50px;
+
+  border: 2px solid red;
+
+  margin: 20px 0;
+}
+
+.card p {
+  color: #666;
+
+  line-height: 25px;
+}
+
+.active {
+  background: #23a6f0;
+
+  color: white;
+}
+
+.active p {
+  color: white;
+}
+
+.active hr {
+  border-color: white;
+}
+
+.active i {
+  background: white;
+
+  color: #23a6f0;
+}

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>project js</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a href="#"><img src="images/logo.png" class="logo" alt="Logo" /></a>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">What's New</a></li>
+          <li><a href="#">Newsletter</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </header>
+
+      <div class="content">
+        <div class="text">
+          <h2>iPhone 13 Pro</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam,
+            voluptatum. Tempore, Placeat error laudantium distinctio ex!
+          </p>
+          <a href="#">All Products</a>
+        </div>
+        <div class="imgBox">
+          <img src="images/0.png" class="start" alt="Main Product" />
+        </div>
+      </div>
+
+      <div class="icons">
+        <img
+          onclick="
+            phones('images/0.png');
+            colors('gold');
+          "
+          src="images/0.png"
+          alt="gold"
+        />
+        <img
+          onclick="
+            phones('images/1.png');
+            colors('#24567d');
+          "
+          src="images/1.png"
+          alt="Blue"
+        />
+        <img
+          onclick="
+            phones('images/2.png');
+            colors('#000');
+          "
+          src="images/2.png"
+          alt="Dark"
+        />
+        <img
+          onclick="
+            phones('images/3.png');
+            colors('#f5f5d0');
+          "
+          src="images/3.png"
+          alt="bage"
+        />
+        <img
+          onclick="
+            phones('images/4.png');
+            colors('#c82525');
+          "
+          src="images/4.png"
+          alt="red"
+        />
+      </div>
+    </div>
+
+    <script src="project.js"></script>
+  </body>
+</html>

@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+nav {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.464);
+    border-bottom: 5px solid #DDD;
+    display: flex;
+    justify-content: space-around;
+    position: fixed;
+    top: 0;
+    align-items: center;
+    backdrop-filter: blur(20px);
+}
+.show{
+    display: block;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    text-transform: capitalize;
+    color: blue;
+}
+
+.logo h1 {
+    font-size: 25px;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+}
+
+ul li a {
+    display: block;
+    text-decoration: none;
+    color: #333;
+    text-transform: capitalize;
+    padding: 25px 20px;
+    font-size: 15px;
+    align-items: center;
+}
+
+.bar {
+    padding: 25px;
+    display: none;
+    cursor: pointer;
+}
+
+.close {
+    padding: 25px 20px;
+    display: none;
+    cursor: pointer;
+}
+
+main {
+    width: 100%;
+    min-height: 100vh;
+    padding: 3px;
+}
+
+.card-container {
+    margin-top: 10%;
+    padding: 3px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 300px;
+    height: fit-content;
+    background-color: rgb(118, 200, 241);
+    margin: 20px;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    box-shadow: 0 0 10px #DDD;
+}
+
+.img-container {
+    width: 200px;
+    height: 200px;
+
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #DDD;
+
+}
+
+.text {
+    width: 100%;
+}
+
+button {
+    outline: 0;
+    border: 0;
+    padding: 10px;
+    display: block;
+    width: 70%;
+    margin: auto;
+    border-radius: 10px;
+    font-size: 18px;
+    text-transform: capitalize;
+}
+
+.text h2 {
+    text-transform: capitalize;
+    margin: 20px;
+    font-size: 20px;
+}
+
+@media (max-width:600px) {
+    .bar {
+        display: block;
+    }
+
+    .close {
+        display: block;
+    }
+
+    ul {
+        width: 250px;
+        height: 100vh;
+        position: absolute;
+        flex-direction: column;
+        right: 0;
+        top: 0;
+        background-color: rgba(0, 0, 0, 0.464);
+        backdrop-filter: blur(20px);
+        display: none;
+    }
+}
